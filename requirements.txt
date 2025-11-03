@@ -1,0 +1,8 @@
+streamlit
+openai
+youtube-transcript-api
+yt-dlp
+whisper
+python-dotenv
+pydub
+
